@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<visitors xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="visitors.xsd">
+
+    <visitor>
+        <name>Rahul Das</name>
+        <mobile>9876543210</mobile>
+        <department>Computer Science</department>
+        <contactPerson>Anita Sen</contactPerson>
+    </visitor>
+
+    <visitor>
+        <name>Suman Ghosh</name>
+        <mobile>9123456789</mobile>
+        <department>Physics</department>
+        <!-- contactPerson is optional -->
+    </visitor>
+
+</visitors>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="visitorsList">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="visitor" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Name is required -->
+                            <xs:element name="name" type="xs:string"/>
+
+                            <!-- Mobile must be exactly 10 digits -->
+                            <xs:element name="mobile">
+                                <xs:simpleType>
+                                    <xs:restriction base="xs:string">
+                                        <xs:pattern value="\d{10}"/>
+                                    </xs:restriction>
+                                </xs:simpleType>
+                            </xs:element>
+
+                            <!-- Department is required -->
+                            <xs:element name="department" type="xs:string"/>
+
+                            <!-- Contact person is optional -->
+                            <xs:element name="contactPerson" type="xs:string" minOccurs="0"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
